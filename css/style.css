@@ -1,0 +1,88 @@
+body {
+    background-image: url("../img/wallpaper.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.img-historia {
+    width: 100%;
+    height: 420px;
+    object-fit: contain;
+}
+.containerhistoria h1 {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.containerhistoria .row {
+    --bs-gutter-x: 3rem;
+    margin-bottom: 4rem;
+    padding-bottom: 4rem;
+    border-bottom: 1px solid var(--bs-border-color);
+}
+
+.containerhistoria .row:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.containerhistoria p {
+    line-height: 1.8;
+    margin: 0;
+}
+
+.containerhistoria {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.containersobre {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.containersobre h1 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.containersobre p {
+    line-height: 1.8;
+}
+
+.containermidias {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.containermidias h1 {
+    text-align: center;
+    line-height: 2;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+
+.containermidias p {
+    line-height: 1.8;
+}
+
+.containermidias .row {
+    --bs-gutter-x: 3rem;
+    margin-bottom: 5rem;
+    padding-bottom: 4rem;
+    border-bottom: 1px solid var(--bs-border-color);
+}
+
+.containermidias h2 {
+    text-align: center;
+    line-height: 2;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+

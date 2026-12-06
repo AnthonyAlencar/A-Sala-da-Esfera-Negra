@@ -86,3 +86,43 @@ body {
     padding-bottom: 1.5rem;
 }
 
+.containerpersonagens {
+    width: 80%;
+    margin: 2rem auto;
+}
+
+.containerpersonagens h1 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.cardpersonagem {
+    position: relative;
+    display: block;
+    color: white;
+    text-decoration: none;
+}
+
+.cardpersonagem img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+}
+
+.cardpersonagem span {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.7);
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.cardpersonagem:hover span {
+    opacity: 1;
+}
+

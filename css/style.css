@@ -6,6 +6,32 @@ body {
     background-attachment: fixed;
 }
 
+.navbar-brand {
+    
+    font-family: 'Stardos Stencil', 'Black Ops One', fantasy;
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: rgb(226, 0, 0);
+}
+
+
+.navbar {
+  padding-top: 1.2rem;
+  padding-bottom: 1.2rem;
+  background-color: black;
+}
+
+.navbar-nav .nav-link {
+  font-size: 1.25rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.dropdown-item {
+  font-size: 1.15rem;
+  padding: 0.6rem 1.2rem;
+}
+
 .img-historia {
     width: 100%;
     height: 420px;
@@ -133,4 +159,74 @@ body {
 .gantzboludo h2 {
     padding:40px;
     padding-top: 1px;
+}
+
+.banner {
+    width: 100%;
+    height: 85vh;
+    object-fit: cover;
+    object-position: contain;
+}
+
+.inicio {
+    background-image: url("../img/bannerbom.jpg");
+    background-size: cover;
+    background-position: center 0px;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.metadetela {
+    height: 30 vh;
+}
+
+.caixametade {
+    height: 30vh;
+    padding: 2rem;
+    background-color: rgba(209, 53, 53, 0);
+}
+
+.caixametade h1 {
+    
+    margin-top: 13rem;
+    font-weight: 100;
+    font-size: 400%;
+    font-weight: 400;
+    color:rgb(3, 77, 0);
+}
+
+.caixametade p {
+    margin-top: 12rem;
+    margin-left: -1.7rem;
+    width: 42rem;
+    font-weight: 100;
+    font-weight: 400;
+    font-size: medium;
+    color:rgb(6, 192, 0);
+}
+
+.quartotela {
+    height: 30 vh;
+}
+
+.caixaquarto {
+    height: 50vh;
+    width: 100vh;
+    margin-top: 13rem;
+    margin-left: 46.5rem;
+    padding-top: 30rem;
+    padding-left: 20rem;
+    padding: 1rem;
+    background-color: rgba(119, 38, 38, 0);
+}
+
+.caixaquarto h2 {
+    font-weight: 950;
+    font-size: xx-large;
+    color: rgb(0, 0, 0);
+}
+
+.caixaquarto p {
+    font-size: xx-small;
+    color:rgb(3, 77, 0);
 }
